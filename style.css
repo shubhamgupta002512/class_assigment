@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: "Arial", sans-serif;
+  color: white;
+}
+
+.container {
+  background: url('https://www.w3schools.com/w3images/forestbridge.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.logo {
+  text-align: left;
+  font-size: 24px;
+  padding: 20px;
+  font-weight: 500;
+}
+
+.content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.content h1 {
+  font-size: 60px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 20px;
+  color: #ddd;
+}
+
+.footer {
+  font-size: 14px;
+  padding: 15px;
+  text-align: left;
+}
+
+.footer a {
+  color: #9cf;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
